@@ -1,0 +1,11 @@
+{"id":"thvottaklutur","n":"Þvottaklútur","stig":"einfalt","rod":1,"stutt":"Þéttur klútur úr bómull með fallegum kanti í öðrum lit.",
+"timi":"3 til 4 klst.","mal":"Um 20 × 21 cm með kanti","nal":["4,0 mm heklunál"],"auka":["Skæri","Gróf saumnál"],
+"efni":["Bómullargarn í milligrófleika (DK eða aran), um 40 g í aðallit","Um 5 g í öðrum lit fyrir kantinn"],"festa":"16 fp og 18 umf = 10 × 10 cm","kann":["fastapinni","snua","litaskipti"],
+"rad":"Notaðu 100% bómull. Hún dregur í sig vatn og þolir heitan þvott, en það gerir akrýl ekki eins vel.",
+"kaflar":[{"r":[
+ {"u":"Byrjun","t":"Heklaðu 31 ll í aðallit.","tala":31,"ein":"ll"},
+ {"u":"1. umf","t":"1 fp í aðra ll frá nálinni og 1 fp í hverja ll út röðina. Snúðu við.","af":30,"r":[[30,1,1]],"tala":30,"ein":"fp"},
+ {"u":"2.–36. umf","t":"1 ll (telst ekki). 1 fp í hvern fp. Snúðu við. Skiptu um lit í síðustu lykkju 36. umferðar.","r":[[30,1,1]],"tala":30,"ein":"fp"},
+ {"u":"Kantur","t":"1 ll. 30 fp eftir efri brún, 2 ll í hornið. 36 fp niður hliðina (1 fp í enda hverrar umferðar), 2 ll. 30 fp eftir neðri brún, 2 ll. 36 fp upp hliðina, 2 ll. Lokaðu með 1 kl í fyrsta fp.","af":132,"r":[[30,1,1],[36,1,1],[30,1,1],[36,1,1]],"tala":132,"ein":"fp og 4 hornbogar"}]}],
+"fragangur":["Klipptu garnið og feldu alla enda.","Bleyttu klútinn, togaðu hann í ferning og láttu þorna flatt."],
+"utskyring":["Ferningur úr fastapinnum er besta æfingin í að halda beinum köntum.","Ef kanturinn dregst saman skaltu hekla hann lausar eða með 4,5 mm nál."],"v":["klutur","fp"]}

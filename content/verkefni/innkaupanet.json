@@ -1,0 +1,20 @@
+{"id":"innkaupanet","n":"Innkaupanet","stig":"midlungs","rod":2,"stutt":"Lítið í vasa, stórt í búðinni. Þéttur botn og teygjanlegt net.",
+"timi":"6 til 8 klst.","mal":"Um 35 cm á hæð þegar það er fullt, fyrir utan höldur","nal":["4,0 mm heklunál"],"auka":["Lykkjumerki","Skæri","Gróf saumnál"],
+"efni":["Sterkt bómullargarn í milligrófleika (DK), um 130 g"],"festa":"Botninn er um 14 cm í þvermál eftir 5. umferð","kann":["studull","tofralykkja","utaukning","i-hring"],
+"rad":"Fyrstu 3 ll í umferðum botnsins teljast sem 1 st. Netið sjálft er heklað í spíral, án þess að loka umferðum. Færðu lykkjumerkið með þér.",
+"kaflar":[{"n":"Botn","r":[
+ {"u":"1. umf","t":"Töfralykkja. 3 ll (= 1 st), 11 st í hringinn. Lokaðu með 1 kl.","tala":12,"ein":"st"},
+ {"u":"2. umf","t":"2 st í hverja lykkju. Lokaðu með 1 kl.","r":[[12,1,2]],"tala":24,"ein":"st"},
+ {"u":"3. umf","t":"*1 st, aukn* 12 sinnum. Lokaðu með 1 kl.","r":[[12,2,3]],"tala":36,"ein":"st"},
+ {"u":"4. umf","t":"*2 st, aukn* 12 sinnum. Lokaðu með 1 kl.","r":[[12,3,4]],"tala":48,"ein":"st"},
+ {"u":"5. umf","t":"*3 st, aukn* 12 sinnum. Lokaðu með 1 kl.","r":[[12,4,5]],"tala":60,"ein":"st"}]},
+ {"n":"Net","r":[
+ {"u":"6. umf","t":"*5 ll, slepptu 2 st, 1 fp í næsta st* 20 sinnum. Síðasti fp fer í byrjun umferðarinnar. Lokaðu ekki.","r":[[20,3,1]],"tala":20,"ein":"ll-bogar"},
+ {"u":"7.–21. umf","t":"*5 ll, 1 fp í næsta ll-boga* 20 sinnum.","r":[[20,1,1]],"tala":20,"ein":"ll-bogar"}]},
+ {"n":"Kantur og höldur","r":[
+ {"u":"22. umf","t":"3 fp í hvern ll-boga. Slepptu fp á milli boganna.","r":[[20,1,3]],"tala":60,"ein":"fp"},
+ {"u":"23. umf","t":"1 fp í hverja lykkju.","r":[[60,1,1]],"tala":60,"ein":"fp"},
+ {"u":"24. umf","t":"8 fp, 45 ll, slepptu 14 fp, 16 fp, 45 ll, slepptu 14 fp, 8 fp.","r":[[8,1,1],[1,14,45],[16,1,1],[1,14,45],[8,1,1]],"tala":122,"ein":"lykkjur (32 fp og 90 ll)"},
+ {"u":"25.–26. umf","t":"1 fp í hverja lykkju og hverja ll. Ljúktu með 1 kl.","r":[[122,1,1]],"tala":122,"ein":"fp"}]}],
+"fragangur":["Klipptu garnið og feldu endana vel, helst um 7 cm í hvora átt. Netið þarf að þola þunga."],
+"utskyring":["Aukn þýðir hér 2 st í sömu lykkju. Botninn er flatur hringur með 12 útaukningum í umferð og netið er bara loftlykkjubogar sem hanga hver í öðrum.","Viltu lengri höldur? Bættu jafn mörgum ll við báðar í 24. umferð. Þá fjölgar lykkjunum í 25. og 26. umferð um sama fjölda."],"v":["net","tofra"]}

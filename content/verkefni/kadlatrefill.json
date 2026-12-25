@@ -1,0 +1,16 @@
+{"id":"kadlatrefill","n":"Kaðlatrefill","stig":"advanced","rod":2,"stutt":"Þrír kaðlar sem líta út eins og prjón, en eru heklaðir.",
+"timi":"20 til 25 klst.","mal":"Um 19 × 160 cm","nal":["5,5 mm heklunál"],"auka":["Lykkjumerki","Skæri","Gróf saumnál"],
+"efni":["Ullargarn í aran-grófleika, um 400 g","Ljós litur sýnir kaðlana best"],"festa":"13 st = 10 cm, áður en kaðlarnir draga verkið saman","kann":["studull","tvofaldur","upphleyptir","kadlar"],
+"rad":"st-f = upphleyptur stuðull að framan, st-a = upphleyptur stuðull að aftan. 2 ll í byrjun umferðar teljast ekki.",
+"kaflar":[{"n":"Uppsetning","r":[
+ {"u":"Byrjun","t":"Heklaðu 30 ll.","tala":30,"ein":"ll"},
+ {"u":"1. umf (ranga)","t":"1 st í þriðju ll frá nálinni og 1 st í hverja ll út röðina. Snúðu við.","af":28,"r":[[28,1,1]],"tala":28,"ein":"st"}]},
+ {"n":"Munstur, 4 umferðir sem eru endurteknar","r":[
+ {"u":"2. umf (rétta)","t":"2 ll. 4 st, *4 st-f, 4 st* 3 sinnum. Snúðu við.","r":[[4,1,1],[3,8,8]],"tala":28,"ein":"lykkjur"},
+ {"u":"3. umf (ranga)","t":"2 ll. 4 st, *4 st-a, 4 st* 3 sinnum. Snúðu við.","r":[[4,1,1],[3,8,8]],"tala":28,"ein":"lykkjur"},
+ {"u":"4. umf (kross)","t":"2 ll. 4 st, *slepptu 2 lykkjum, 1 upphleyptur tvöf. st að framan um hvora af næstu 2, farðu til baka og heklaðu 1 upphleyptan tvöf. st að framan um hvora af þeim 2 sem þú slepptir, 4 st* 3 sinnum. Snúðu við.","r":[[4,1,1],[3,8,8]],"tala":28,"ein":"lykkjur"},
+ {"u":"5. umf (ranga)","t":"Eins og 3. umferð.","r":[[4,1,1],[3,8,8]],"tala":28,"ein":"lykkjur"},
+ {"u":"6.–129. umf","t":"Endurtaktu 2. til 5. umferð 31 sinni í viðbót, eða þar til trefillinn er nógu langur.","r":[[28,1,1]],"tala":28,"ein":"lykkjur"},
+ {"u":"130. umf","t":"1 ll (telst ekki). 1 fp í hverja lykkju.","r":[[28,1,1]],"tala":28,"ein":"fp"}]}],
+"fragangur":["Klipptu garnið og feldu endana.","Formaðu í bleyti og ýttu kaðlana upp með fingrunum á meðan ullin er rök."],
+"utskyring":["Á röngunni eru notaðir upphleyptir stuðlar að aftan svo að kaðlarnir standi alltaf upp úr á réttunni.","Farðu með seinni tvo tvöföldu stuðlana fram fyrir þá fyrri í hverjum krossi. Ef þú víxlar því á milli krossa verður kaðallinn ójafn."],"v":["kadall","upphl"]}

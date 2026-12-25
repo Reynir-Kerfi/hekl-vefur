@@ -1,0 +1,19 @@
+{"id":"hufa","n":"Hlý húfa","stig":"midlungs","rod":1,"stutt":"Hekluð í hring frá kolli og niður. Engir saumar.",
+"timi":"5 til 6 klst.","mal":"Um 51 cm í hring og 21 cm á hæð, passar höfði sem er 54 til 57 cm","nal":["5,0 mm heklunál"],"auka":["Lykkjumerki","Skæri","Gróf saumnál"],
+"efni":["Ullargarn eða ullarblanda í aran-grófleika, um 90 g","Um 10 g í öðrum lit fyrir kantinn, ef þú vilt"],"festa":"14 hst og 10 umf = 10 × 10 cm","kann":["tofralykkja","halfstudull","utaukning","i-hring"],
+"rad":"Settu lykkjumerki í fyrsta hst í hverri umferð. Þá sérðu alltaf hvar umferðin byrjar.",
+"kaflar":[{"n":"Kollur","r":[
+ {"u":"1. umf","t":"Töfralykkja. 2 ll (teljast ekki), 8 hst í hringinn. Lokaðu með 1 kl í fyrsta hst. Allar umferðir byrja og enda svona.","tala":8,"ein":"hst"},
+ {"u":"2. umf","t":"2 hst í hverja lykkju.","r":[[8,1,2]],"tala":16,"ein":"hst"},
+ {"u":"3. umf","t":"*1 hst, aukn* 8 sinnum.","r":[[8,2,3]],"tala":24,"ein":"hst"},
+ {"u":"4. umf","t":"*2 hst, aukn* 8 sinnum.","r":[[8,3,4]],"tala":32,"ein":"hst"},
+ {"u":"5. umf","t":"*3 hst, aukn* 8 sinnum.","r":[[8,4,5]],"tala":40,"ein":"hst"},
+ {"u":"6. umf","t":"*4 hst, aukn* 8 sinnum.","r":[[8,5,6]],"tala":48,"ein":"hst"},
+ {"u":"7. umf","t":"*5 hst, aukn* 8 sinnum.","r":[[8,6,7]],"tala":56,"ein":"hst"},
+ {"u":"8. umf","t":"*6 hst, aukn* 8 sinnum.","r":[[8,7,8]],"tala":64,"ein":"hst"},
+ {"u":"9. umf","t":"*7 hst, aukn* 8 sinnum.","r":[[8,8,9]],"tala":72,"ein":"hst"}]},
+ {"n":"Hliðar og kantur","r":[
+ {"u":"10.–19. umf","t":"1 hst í hverja lykkju. Skiptu um lit í lok 19. umferðar ef kanturinn á að vera í öðrum lit.","r":[[72,1,1]],"tala":72,"ein":"hst"},
+ {"u":"20.–22. umf","t":"1 ll (telst ekki). 1 fp í hverja lykkju. Lokaðu með 1 kl.","r":[[72,1,1]],"tala":72,"ein":"fp"}]}],
+"fragangur":["Klipptu garnið, feldu endana og lokaðu gatinu í kollinum vel með endanum úr töfralykkjunni.","Formaðu húfuna yfir skál eða blöðru á stærð við höfuð."],
+"utskyring":["Aukn þýðir 2 hst í sömu lykkju. Kollurinn stækkar um 8 lykkjur í hverri umferð þar til hann er nógu víður, svo vaxa hliðarnar beint niður.","Minni húfa: hættu að auka eftir 8. umferð (64 hst, um 46 cm). Stærri húfa: bættu við einni útaukningarumferð með *8 hst, aukn* (80 hst, um 57 cm)."],"v":["hufa","tofra"]}

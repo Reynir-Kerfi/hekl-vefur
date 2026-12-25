@@ -1,0 +1,13 @@
+{"id":"ommuferningur","n":"Ömmuferningur","stig":"einfalt","rod":2,"stutt":"Klassíkin sem verður að teppi, púða eða tösku.",
+"timi":"um 1 klst. á ferning","mal":"Um 14 × 14 cm","nal":["5,0 mm heklunál"],"auka":["Skæri","Gróf saumnál"],
+"efni":["Ullargarn eða ullarblanda í aran-grófleika, um 20 g alls","Gaman er að nota 3 til 5 liti, tilvalið fyrir afganga"],"festa":"Skiptir ekki öllu máli hér, en allir ferningar í sama verki þurfa að vera jafnstórir","kann":["studull","kedjulykkja","bil","litaskipti"],
+"rad":"Hópur þýðir hér 3 stuðlar í sama bil. Fyrstu 3 loftlykkjurnar í umferð teljast sem 1 stuðull.",
+"kaflar":[{"r":[
+ {"u":"Byrjun","t":"Heklaðu 4 ll og tengdu í hring með 1 kl í fyrstu ll.","tala":4,"ein":"ll"},
+ {"u":"1. umf","t":"Allt er heklað inn í hringinn: 3 ll (= 1 st), 2 st, 2 ll. *3 st, 2 ll*, endurtaktu frá * til * 3 sinnum alls. Lokaðu með 1 kl í þriðju ll.","af":4,"r":[[4,1,3]],"tala":12,"ein":"st og 4 hornbogar","bogar":4},
+ {"u":"2. umf","t":"Færðu þig í hornið með kl. Í hvert horn: 3 st, 2 ll, 3 st. 1 ll á milli horna. Lokaðu með 1 kl.","af":"bogar","r":[[4,1,6]],"tala":24,"ein":"st og 4 hornbogar","bogar":8},
+ {"u":"3. umf","t":"Í hvert horn: 3 st, 2 ll, 3 st. Í hvert ll-bil á hliðunum: 3 st. 1 ll á milli hópa. Lokaðu með 1 kl.","af":"bogar","r":[[4,1,6],[4,1,3]],"tala":36,"ein":"st og 4 hornbogar","bogar":12},
+ {"u":"4. umf","t":"Eins og 3. umferð. Nú eru 2 ll-bil á hverri hlið.","af":"bogar","r":[[4,1,6],[8,1,3]],"tala":48,"ein":"st og 4 hornbogar","bogar":16},
+ {"u":"5. umf","t":"Eins og 3. umferð. Nú eru 3 ll-bil á hverri hlið.","af":"bogar","r":[[4,1,6],[12,1,3]],"tala":60,"ein":"st og 4 hornbogar","bogar":20}]}],
+"fragangur":["Klipptu garnið og feldu endana.","Formaðu ferninginn í bleyti áður en þú saumar nokkra saman."],
+"utskyring":["Ferningurinn stækkar aðeins í hornunum. Í hverri umferð bætast við 12 stuðlar, þess vegna getur hann orðið eins stór og þú vilt.","Myndbandið er á íslensku og notar sömu skammstafanir og þessi síða. Smáatriði geta verið önnur en hér, til dæmis hvernig umferð byrjar."],"v":["granny"]}

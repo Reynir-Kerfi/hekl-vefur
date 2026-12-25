@@ -1,0 +1,10 @@
+{"id":"ennisband","n":"Ennisband með rifflum","stig":"einfalt","rod":3,"stutt":"Teygjanlegt og hlýtt. Einn beinn renningur, saumaður saman.",
+"timi":"3 til 4 klst.","mal":"Um 10,5 cm breitt og 50 cm í hring, passar höfði sem er 54 til 57 cm","nal":["5,0 mm heklunál"],"auka":["Málband","Skæri","Gróf saumnál"],
+"efni":["Ullargarn eða ullarblanda í aran-grófleika, um 45 g"],"festa":"14 hst og 10 umf = 10 × 10 cm","kann":["halfstudull","aftari-bogi","snua"],
+"rad":"Bandið er heklað þversum. Þess vegna snúa rifflurnar rétt og það teygist utan um höfuðið.",
+"kaflar":[{"r":[
+ {"u":"Byrjun","t":"Heklaðu 17 ll.","tala":17,"ein":"ll"},
+ {"u":"1. umf","t":"1 hst í þriðju ll frá nálinni (fyrstu 2 ll teljast ekki) og 1 hst í hverja ll út röðina. Snúðu við.","af":15,"r":[[15,1,1]],"tala":15,"ein":"hst"},
+ {"u":"2.–50. umf","t":"2 ll (teljast ekki). 1 hst í aftari lykkjubogann á hverjum hst. Snúðu við.","r":[[15,1,1]],"tala":15,"ein":"hst"}]}],
+"fragangur":["Mátaðu. Bandið á að vera um 5 cm styttra en ummál höfuðsins. Bættu við eða slepptu umferðum eftir þörfum.","Leggðu endana saman með réttuna inn og tengdu þá með 15 kl, í gegnum báðar brúnir. Snúðu bandinu við og feldu endana."],
+"utskyring":["Fremri lykkjuboginn sem þú sleppir verður að línu á yfirborðinu. Það eru rifflurnar.","Lengdinni er stjórnað með fjölda umferða, svo auðvelt er að sníða bandið að hvaða höfði sem er."],"v":["band","hst"]}

@@ -1,0 +1,17 @@
+{"id":"blundudukur","n":"Blúndudúkur","stig":"advanced","rod":3,"stutt":"Fínt garn, lítil nál og níu umferðir af skeljum og píkó.",
+"timi":"4 til 5 klst.","mal":"Um 13 cm í þvermál eftir formun","nal":["1,75 mm heklunál úr stáli"],"auka":["Títuprjónar og formunarmotta","Skæri","Fín saumnál"],
+"efni":["Heklugarn úr bómull, nr. 10, um 8 g"],"festa":"Fyrstu 3 umferðirnar eru um 4,5 cm í þvermál","kann":["studull","tvofaldur","skeljar"],
+"rad":"Fyrstu 3 ll í umferð teljast sem 1 st og fyrstu 4 ll í 8. umferð sem 1 tvöf. st. Skel er hér stuðlar, ll og stuðlar í sama boga.",
+"kaflar":[{"r":[
+ {"u":"Byrjun","t":"Heklaðu 6 ll og tengdu í hring með 1 kl.","tala":6,"ein":"ll"},
+ {"u":"1. umf","t":"3 ll (= 1 st), 23 st í hringinn. Lokaðu með 1 kl.","af":1,"r":[[1,1,24]],"tala":24,"ein":"st"},
+ {"u":"2. umf","t":"*1 st í næsta st, 1 ll* 24 sinnum. Lokaðu með 1 kl.","r":[[24,1,1]],"tala":24,"ein":"st og 24 ll-bil","bogar":24},
+ {"u":"3. umf","t":"1 kl í ll-bilið. 2 st í hvert ll-bil. Lokaðu með 1 kl.","af":"bogar","r":[[24,1,2]],"tala":48,"ein":"st"},
+ {"u":"4. umf","t":"1 ll (telst ekki). *1 fp, 7 ll, slepptu 3 st* 12 sinnum. Lokaðu með 1 kl í fyrsta fp.","r":[[12,4,1]],"tala":12,"ein":"fp og 12 ll-bogar","bogar":12},
+ {"u":"5. umf","t":"Færðu þig í miðjan ll-boga með kl. Í hvern boga: skel með 3 st, 2 ll, 3 st. 1 ll á milli skelja. Lokaðu með 1 kl.","af":"bogar","r":[[12,1,6]],"tala":72,"ein":"st í 12 skeljum","bogar":12},
+ {"u":"6. umf","t":"Færðu þig í miðja skel með kl. Í hvern 2-ll boga: 3 st, 2 ll, 3 st. 3 ll á milli skelja. Lokaðu með 1 kl.","af":"bogar","r":[[12,1,6]],"tala":72,"ein":"st í 12 skeljum","bogar":12},
+ {"u":"7. umf","t":"Færðu þig í miðja skel með kl. Í hvern 2-ll boga: 4 st, 2 ll, 4 st. 3 ll á milli skelja. Lokaðu með 1 kl.","af":"bogar","r":[[12,1,8]],"tala":96,"ein":"st í 12 skeljum","bogar":12},
+ {"u":"8. umf","t":"Færðu þig í miðja skel með kl. *11 tvöf. st í 2-ll bogann, 1 fp í 3-ll bogann* 12 sinnum. Lokaðu með 1 kl.","af":"bogar","r":[[12,1,12]],"tala":144,"ein":"lykkjur (132 tvöf. st og 12 fp)"},
+ {"u":"9. umf","t":"1 ll (telst ekki). *1 fp í hvern af 11 tvöf. st og píkó eftir 3., 6. og 9. fp, 1 kl í fp á milli blævængja* 12 sinnum.","r":[[12,11,11],[12,1,1]],"tala":144,"ein":"lykkjur (132 fp og 12 kl) og 36 píkó"}]}],
+"fragangur":["Klipptu garnið og feldu endana með fínni nál.","Bleyttu dúkinn, teygðu hvern blævæng út og festu með títuprjónum. Láttu þorna alveg. Blúndan opnast ekki fyrr en þá."],
+"utskyring":["Dúkurinn er byggður á 12 eins geirum. Ef einn geirinn gengur upp ganga þeir allir upp, svo teldu einn í einu.","Það er eðlilegt að dúkurinn bylgjist aðeins á nálinni. Formunin sléttir hann.","Myndbandið sýnir annan lítinn dúk með líku garni og líkri nál. Tæknin er sú sama en munstrið ekki."],"v":["dukur","skel","pikko"]}

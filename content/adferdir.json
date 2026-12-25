@@ -1,0 +1,31 @@
+{
+ "fyrstu-skrefin": [
+  {"id":"grip","n":"Halda á nál og garni","p":["Haltu nálinni í hendinni sem þú skrifar með. Sumum finnst best að halda á henni eins og blýanti, öðrum eins og hníf. Bæði er rétt, veldu það sem þreytir þig minnst.","Láttu garnið liggja yfir vísifingur hinnar handarinnar og undir fingurna þar fyrir neðan. Þannig rennur það jafnt. Ef lykkjurnar verða stífar skaltu slaka á garninu, ekki nálinni."],"v":["nal","fyrstu"]},
+  {"id":"byrjunarlykkja","mynd":"slipKnot","n":"Byrjunarlykkja","p":["Leggðu garnið í lykkju þannig að endinn liggi undir. Sæktu garnið sem kemur frá hnyklinum í gegnum lykkjuna með nálinni og togaðu varlega í báða enda.","Lykkjan á að sitja laust á nálinni og geta runnið. Hún telst aldrei með þegar þú telur lykkjur."],"v":["hnutur"]},
+  {"id":"loftlykkja","n":"Loftlykkja (ll)","t":"ll","p":["Næstum öll verk byrja á röð af loftlykkjum. Teldu V-in sem snúa að þér. Lykkjan sem er á nálinni telst ekki með."],"v":["ll","ll2"]},
+  {"id":"fastapinni","n":"Fastapinni (fp)","t":"fp","p":["Lægsta og þéttasta lykkjan. Sumir kalla hana fastalykkju. Þegar þú heklar fyrstu umferð ofan í loftlykkjur byrjar þú í annarri loftlykkju frá nálinni."],"v":["fp"]},
+  {"id":"snua","mynd":"turning","n":"Snúa við og telja","p":["Í lok umferðar heklar þú 1 loftlykkju, snýrð verkinu eins og blaðsíðu í bók og heklar til baka. Loftlykkjan gefur nálinni hæð og telst ekki sem lykkja þegar unnið er með fastapinna.","Teldu lykkjurnar í lok hverrar umferðar á meðan þú ert að læra. Ef þeim fækkar hefur síðasta lykkjan gleymst. Ef þeim fjölgar hefur þú heklað tvisvar í sömu lykkju."],"v":[]},
+  {"id":"kedjulykkja","n":"Keðjulykkja (kl)","t":"kl","p":["Notuð til að tengja saman hring eða færa sig á nýjan stað án þess að bæta við hæð."],"v":["kl"]},
+  {"id":"halfstudull","n":"Hálfstuðull (hst)","t":"hst","p":["Aðeins hærri og mýkri en fastapinni. Í uppskriftunum hér byrjar umferð á 2 loftlykkjum sem teljast ekki með."],"v":["hst"]},
+  {"id":"studull","n":"Stuðull (st)","t":"st","p":["Há lykkja sem vinnst hratt. Ömmuferningar, teppi og net eru oft úr stuðlum."],"v":["st"]},
+  {"id":"tvofaldur","n":"Tvöfaldur stuðull (tvöf. st)","t":"tst","p":["Eins og stuðull, nema garninu er slegið tvisvar upp á nálina í byrjun. Hann er notaður í blúndur og kaðla."],"v":["tst"]},
+  {"id":"endar","n":"Klippa og ganga frá endum","p":["Klipptu garnið og skildu eftir um 15 cm. Dragðu endann alveg í gegnum síðustu lykkjuna og hertu að.","Þræddu endann í grófa saumnál og saumaðu hann fram og til baka undir lykkjurnar á röngunni, um 5 cm í hvora átt."],"v":["endar","endar2"]}
+ ],
+ "einfalt": [
+  {"id":"litaskipti","n":"Skipta um lit","p":["Skiptu um lit áður en síðasta lykkjan með gamla litnum er búin. Þegar aðeins síðasti uppslátturinn er eftir sleppir þú gamla garninu og dregur nýja litinn í gegnum lykkjurnar á nálinni.","Þá er lykkjan á nálinni strax í nýja litnum og skilin verða hrein."],"v":["litur"]},
+  {"id":"aftari-bogi","n":"Hekla í aftari lykkjubogann","mynd":"stitchTop","p":["Efst á hverri lykkju eru tveir bogar sem mynda V. Venjulega fer nálin undir báða. Ef þú stingur aðeins undir þann sem er fjær þér verður fremri boginn eftir og myndar línu.","Þegar þetta er gert í hverri umferð koma teygjanlegar rifflur."],"v":["aftari"]},
+  {"id":"bil","n":"Hekla í bil í stað lykkju","p":["Í ömmuferningi stingur þú ekki í lykkjurnar sjálfar heldur í bilið á milli hópanna. Nálin fer þá alveg undir loftlykkjurnar og lykkjurnar þínar vefjast utan um þær."],"v":["granny"]}
+ ],
+ "midlungs": [
+  {"id":"tofralykkja","n":"Töfralykkja","p":["Töfralykkja er stillanlegur hringur. Vefðu garninu um fingurna, heklaðu fyrstu umferðina utan um hringinn og togaðu svo í lausa endann þar til gatið lokast.","Ef þetta reynist erfitt í byrjun má hekla 2 loftlykkjur og setja alla fyrstu umferðina í aðra loftlykkju frá nálinni."],"v":["tofra"]},
+  {"id":"utaukning","n":"Útaukning og úrtaka","p":["Útaukning (aukn) er tvær lykkjur í sömu lykkju, þá fjölgar um eina. Úrtaka er þegar tvær lykkjur eru teknar saman, þá fækkar um eina.","Úrtaka með fastapinnum: dragðu garn upp í gegnum tvær lykkjur í röð þar til 3 lykkjur eru á nálinni og dragðu svo garnið í gegnum þær allar."],"v":["ut","ur"]},
+  {"id":"i-hring","n":"Flatur hringur","p":["Hringur helst flatur ef jafn mörgum lykkjum er bætt við í hverri umferð. Fyrir fastapinna eru það oftast 6, fyrir hálfstuðla 8 og fyrir stuðla 12.","Bylgjast kanturinn? Þá eru útaukningarnar of margar. Verður hringurinn að skál? Þá eru þær of fáar."],"v":["hringur"]},
+  {"id":"formun","n":"Forma verkið","p":["Bleyttu verkið, kreistu vatnið úr með handklæði og leggðu það flatt í rétt mál. Festu með títuprjónum og láttu það þorna alveg.","Ull og bómull formast vel í bleyti. Akrýl tekur best við gufu úr hæfilegri fjarlægð, því það bráðnar ef straujárnið snertir það."],"v":["blokk"]}
+ ],
+ "advanced": [
+  {"id":"upphleyptir","n":"Upphleyptir stuðlar","p":["Upphleyptur stuðull er heklaður utan um legginn á lykkjunni fyrir neðan, ekki í toppinn á henni. Að framan (st-f) fer nálin inn að framan, aftur fyrir legginn og út að framan. Að aftan (st-a) fer hún inn að aftan, fram fyrir legginn og út að aftan.","Upphleyptur stuðull að framan stendur upp úr verkinu. Upphleyptur stuðull að aftan sekkur inn í það og stendur upp úr hinum megin."],"v":["upphl"]},
+  {"id":"kadlar","n":"Kaðlar","p":["Kaðall verður til þegar lykkjur eru heklaðar í öfugri röð. Slepptu 2 lykkjum, heklaðu í næstu 2 og farðu svo til baka og heklaðu í þær sem þú slepptir.","Í krossinum eru notaðir tvöfaldir stuðlar, því þeir þurfa að ná lengra en venjulegir stuðlar."],"v":["kadall"]},
+  {"id":"osynileg-urtaka","n":"Ósýnileg úrtaka","p":["Stingdu nálinni undir fremri lykkjubogann á tveimur næstu lykkjum í röð, án þess að sækja garn á milli. Sæktu svo garnið, dragðu það í gegnum báða bogana og ljúktu við venjulegan fastapinna.","Með þessu móti sjást engin göt á réttunni og troðið helst inni."],"v":["osynileg","loka"]},
+  {"id":"skeljar","n":"Skeljar og píkó","p":["Skel er nokkrir stuðlar í sama stað. Með loftlykkjum í miðjunni verður til bogi sem næsta skel getur setið í.","Píkó er lítill hnúður á kanti: 3 loftlykkjur og 1 keðjulykkja í fyrstu þeirra."],"v":["skel","pikko"]}
+ ]
+}
