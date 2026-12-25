@@ -11,7 +11,7 @@
   {"id":"tvofaldur","n":"Tvöfaldur stuðull (tvöf. st)","t":"tst","p":["Eins og stuðull, nema garninu er slegið tvisvar upp á nálina í byrjun. Hann er notaður í blúndur og kaðla."],"v":["tst"]},
   {"id":"endar","n":"Klippa og ganga frá endum","p":["Klipptu garnið og skildu eftir um 15 cm. Dragðu endann alveg í gegnum síðustu lykkjuna og hertu að.","Þræddu endann í grófa saumnál og saumaðu hann fram og til baka undir lykkjurnar á röngunni, um 5 cm í hvora átt."],"v":["endar","endar2"]}
  ],
- "einfalt": [
+ "audvelt": [
   {"id":"litaskipti","n":"Skipta um lit","p":["Skiptu um lit áður en síðasta lykkjan með gamla litnum er búin. Þegar aðeins síðasti uppslátturinn er eftir sleppir þú gamla garninu og dregur nýja litinn í gegnum lykkjurnar á nálinni.","Þá er lykkjan á nálinni strax í nýja litnum og skilin verða hrein."],"v":["litur"]},
   {"id":"aftari-bogi","n":"Hekla í aftari lykkjubogann","mynd":"stitchTop","p":["Efst á hverri lykkju eru tveir bogar sem mynda V. Venjulega fer nálin undir báða. Ef þú stingur aðeins undir þann sem er fjær þér verður fremri boginn eftir og myndar línu.","Þegar þetta er gert í hverri umferð koma teygjanlegar rifflur."],"v":["aftari"]},
   {"id":"bil","n":"Hekla í bil í stað lykkju","p":["Í ömmuferningi stingur þú ekki í lykkjurnar sjálfar heldur í bilið á milli hópanna. Nálin fer þá alveg undir loftlykkjurnar og lykkjurnar þínar vefjast utan um þær."],"v":["granny"]}
@@ -22,7 +22,7 @@
   {"id":"i-hring","n":"Flatur hringur","p":["Hringur helst flatur ef jafn mörgum lykkjum er bætt við í hverri umferð. Fyrir fastapinna eru það oftast 6, fyrir hálfstuðla 8 og fyrir stuðla 12.","Bylgjast kanturinn? Þá eru útaukningarnar of margar. Verður hringurinn að skál? Þá eru þær of fáar."],"v":["hringur"]},
   {"id":"formun","n":"Forma verkið","p":["Bleyttu verkið, kreistu vatnið úr með handklæði og leggðu það flatt í rétt mál. Festu með títuprjónum og láttu það þorna alveg.","Ull og bómull formast vel í bleyti. Akrýl tekur best við gufu úr hæfilegri fjarlægð, því það bráðnar ef straujárnið snertir það."],"v":["blokk"]}
  ],
- "lengra-komnir": [
+ "krefjandi": [
   {"id":"upphleyptir","n":"Upphleyptir stuðlar","p":["Upphleyptur stuðull er heklaður utan um legginn á lykkjunni fyrir neðan, ekki í toppinn á henni. Að framan (st-f) fer nálin inn að framan, aftur fyrir legginn og út að framan. Að aftan (st-a) fer hún inn að aftan, fram fyrir legginn og út að aftan.","Upphleyptur stuðull að framan stendur upp úr verkinu. Upphleyptur stuðull að aftan sekkur inn í það og stendur upp úr hinum megin."],"v":["upphl"]},
   {"id":"kadlar","n":"Kaðlar","p":["Kaðall verður til þegar lykkjur eru heklaðar í öfugri röð. Slepptu 2 lykkjum, heklaðu í næstu 2 og farðu svo til baka og heklaðu í þær sem þú slepptir.","Í krossinum eru notaðir tvöfaldir stuðlar, því þeir þurfa að ná lengra en venjulegir stuðlar."],"v":["kadall"]},
   {"id":"osynileg-urtaka","n":"Ósýnileg úrtaka","p":["Stingdu nálinni undir fremri lykkjubogann á tveimur næstu lykkjum í röð, án þess að sækja garn á milli. Sæktu svo garnið, dragðu það í gegnum báða bogana og ljúktu við venjulegan fastapinna.","Með þessu móti sjást engin göt á réttunni og troðið helst inni."],"v":["osynileg","loka"]},
