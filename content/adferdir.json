@@ -22,7 +22,7 @@
   {"id":"i-hring","n":"Flatur hringur","p":["Hringur helst flatur ef jafn mörgum lykkjum er bætt við í hverri umferð. Fyrir fastapinna eru það oftast 6, fyrir hálfstuðla 8 og fyrir stuðla 12.","Bylgjast kanturinn? Þá eru útaukningarnar of margar. Verður hringurinn að skál? Þá eru þær of fáar."],"v":["hringur"]},
   {"id":"formun","n":"Forma verkið","p":["Bleyttu verkið, kreistu vatnið úr með handklæði og leggðu það flatt í rétt mál. Festu með títuprjónum og láttu það þorna alveg.","Ull og bómull formast vel í bleyti. Akrýl tekur best við gufu úr hæfilegri fjarlægð, því það bráðnar ef straujárnið snertir það."],"v":["blokk"]}
  ],
- "advanced": [
+ "lengra-komnir": [
   {"id":"upphleyptir","n":"Upphleyptir stuðlar","p":["Upphleyptur stuðull er heklaður utan um legginn á lykkjunni fyrir neðan, ekki í toppinn á henni. Að framan (st-f) fer nálin inn að framan, aftur fyrir legginn og út að framan. Að aftan (st-a) fer hún inn að aftan, fram fyrir legginn og út að aftan.","Upphleyptur stuðull að framan stendur upp úr verkinu. Upphleyptur stuðull að aftan sekkur inn í það og stendur upp úr hinum megin."],"v":["upphl"]},
   {"id":"kadlar","n":"Kaðlar","p":["Kaðall verður til þegar lykkjur eru heklaðar í öfugri röð. Slepptu 2 lykkjum, heklaðu í næstu 2 og farðu svo til baka og heklaðu í þær sem þú slepptir.","Í krossinum eru notaðir tvöfaldir stuðlar, því þeir þurfa að ná lengra en venjulegir stuðlar."],"v":["kadall"]},
   {"id":"osynileg-urtaka","n":"Ósýnileg úrtaka","p":["Stingdu nálinni undir fremri lykkjubogann á tveimur næstu lykkjum í röð, án þess að sækja garn á milli. Sæktu svo garnið, dragðu það í gegnum báða bogana og ljúktu við venjulegan fastapinna.","Með þessu móti sjást engin göt á réttunni og troðið helst inni."],"v":["osynileg","loka"]},
